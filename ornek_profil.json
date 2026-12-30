@@ -1,0 +1,20 @@
+{
+  "ad": "Deniz Örnek",
+  "egitim": {
+    "sinif": "11. sınıf",
+    "ulke": "Türkiye",
+    "akademik_ilgiler": ["fizik", "bilgisayar bilimi"]
+  },
+  "dersler": {
+    "calisma_hedefleri": ["Günde 40 soru çözmek", "Kimya netlerini artırmak"]
+  },
+  "hedefler": ["Bilgisayar mühendisliği okumak", "Kendi uygulamamı yayınlamak"],
+  "ilgi_alanlari": {
+    "yazilim": ["Python"],
+    "diger": ["satranç", "fotoğrafçılık"]
+  },
+  "tercihler": {
+    "iletisim_dili": "Türkçe",
+    "aciklama_tarzi": ["kısa", "örnekli"]
+  }
+}

@@ -1,0 +1,15 @@
+PyQt6>=6.6
+psutil
+edge-tts
+SpeechRecognition
+PyAudio
+certifi
+pypdf
+
+# Yalnızca macOS: kamera, ekran ve metin tanıma
+pyobjc-framework-Cocoa; sys_platform == "darwin"
+pyobjc-framework-Vision; sys_platform == "darwin"
+pyobjc-framework-AVFoundation; sys_platform == "darwin"
+pyobjc-framework-CoreMedia; sys_platform == "darwin"
+pyobjc-framework-Quartz; sys_platform == "darwin"
+pyobjc-framework-libdispatch; sys_platform == "darwin"
